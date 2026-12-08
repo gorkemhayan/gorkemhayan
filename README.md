@@ -2,9 +2,7 @@
   <img src="banner.gif" width="100%" alt="night shift" />
 </p>
 
-<p align="center">
-  <img src="name.svg" width="100%" alt="gorkem" />
-</p>
+
 
 <p align="center">
   <code>SOC</code> · <code>Blue Team</code> · <code>Threat Hunting</code> · <code>Detection</code>
