@@ -5,12 +5,12 @@
 
 
 <p align="center">
-  <code>SOC</code> · <code>Blue Team</code> · <code>Threat Hunting</code> · <code>Detection</code>
+  <code>SOC</code> · <code>DFIR</code> · <code>Threat Hunting</code> · <code>Detection</code>
 </p>
 
 <p align="center">
   <b>it student. learning to hunt in logs.</b><br/>
-  wazuh · sysmon · splunk · wireshark
+  wazuh · sysmon · volatility · splunk · wireshark
 </p>
 
 <p align="center">
