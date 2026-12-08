@@ -1,23 +1,26 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:a855f7&height=140&section=header" />
+  <img src="banner.gif" width="100%" alt="night shift" />
 </p>
-
-```
-$ whoami
-it student, working toward soc / blue team.
-mostly logs, alerts and figuring out what actually happened.
-
-$ cat now.txt
-- building a small home lab (wazuh + sysmon)
-- writing my own detection rules
-- reading a lot of windows event logs
-```
-
-```
-$ ls ~/tools
-splunk  wazuh  sysmon  wireshark  sigma  cyberchef  python  bash
-```
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,100:0d1117&height=80&section=footer" />
+  <img src="name.svg" width="100%" alt="gorkem" />
 </p>
+
+<p align="center">
+  <code>SOC</code> · <code>Blue Team</code> · <code>Threat Hunting</code> · <code>Detection</code>
+</p>
+
+<p align="center">
+  <b>it student. learning to hunt in logs.</b><br/>
+  wazuh · sysmon · splunk · wireshark
+</p>
+
+<p align="center">
+  <sub>status: night shift · <code>tail -f /var/log/*</code></sub>
+</p>
+
+<p align="center">
+  <img src="hunt-grid.svg" width="100%" alt="hunt" />
+</p>
+
+<!-- ZmxhZ3t5MHVfcjM0ZF90aDNfbDBnc30= -->
