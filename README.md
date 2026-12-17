@@ -4,14 +4,12 @@
 
 3rd-year IT student. I build small AI tools, hunt for the ways they fail, and fix them.
 
-**LLM apps** · Claude API, prompt design, structured JSON output, retrieval with cited sources, prompt caching, cost tracking
+**Build** · Claude API, FastAPI, [n8n workflow](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/n8n/copilot-events.json), [MCP server](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/copilot/mcp_server.py)
 
-**Automation** · n8n workflows, webhooks, retries with backoff, duplicate handling, Telegram alerts
+**Test** · [evals with frozen test sets](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/docs/EVALUATION_REPORT.md), [a validator for every AI draft](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/copilot/validator.py)
 
-**Integrations** · REST APIs with FastAPI, MCP server and tools
+**Secure** · [masking personal data](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/copilot/pii.py) before it reaches the model, [prompt injection tests](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/eval/attacks_v2.yml)
 
-**Testing AI output** · frozen eval sets, model comparison, output validation, human review
+**Fix** · [what broke, and how I fixed it](https://github.com/gorkemhayan/diamond-expert-copilot#what-broke-and-how-i-fixed-it)
 
-**Cybersecurity, applied to AI** · prompt injection testing, masking personal data before it reaches the model, token-based access control, rate limits, keeping secrets out of the repo
-
-**Engineering** · Python, SQLite, pytest, Git, GitHub Actions, PowerShell, Claude Code
+I use Claude Code to build faster, and I review every change it makes.
