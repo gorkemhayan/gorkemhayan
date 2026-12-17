@@ -4,8 +4,14 @@
 
 3rd-year IT student in Gdynia, Poland. I build small AI tools, hunt for the ways they fail, and fix them.
 
-**[Diamond Expert Copilot](https://github.com/gorkemhayan/diamond-expert-copilot)**: an unofficial agent-assist prototype for jewelry customer service. Claude drafts, a validator checks, a human sends.
+**LLM apps** · Claude API, prompt design, structured JSON output, retrieval with cited sources, prompt caching, cost tracking
 
-**The security side of it:** personal data is masked before it reaches the model, and manipulation attempts are flagged for a human. On 12 unseen attacks I wrote myself, keyword rules caught 4; with Claude Sonnet 5.5 as a second line, 12.
+**Automation** · n8n workflows, webhooks, retries with backoff, duplicate handling, Telegram alerts
 
-Python · FastAPI · SQLite · Claude API · n8n · MCP
+**Integrations** · REST APIs with FastAPI, MCP server and tools
+
+**Testing AI output** · frozen eval sets, model comparison, output validation, human review
+
+**Cybersecurity, applied to AI** · prompt injection testing, masking personal data before it reaches the model, token-based access control, rate limits, keeping secrets out of the repo
+
+**Engineering** · Python, SQLite, pytest, Git, GitHub Actions, PowerShell, Claude Code
