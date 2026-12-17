@@ -1,15 +1,15 @@
-<p align="center">
+<picture>
   <img src="banner.webp" width="100%" alt="Animated night scene: a hooded figure codes at a desk while the windows of the building outside spell build, break, hunt, fix" />
-</p>
+</picture>
 
-3rd-year IT student. I build small AI tools, hunt for the ways they fail, and fix them.
+3rd-year IT student. I build AI tools and automations, hunt for the ways they fail, and fix them.
 
-**Build** · Claude API, FastAPI, [n8n workflow](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/n8n/copilot-events.json), [MCP server](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/copilot/mcp_server.py)
-
-**Test** · [evals with frozen test sets](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/docs/EVALUATION_REPORT.md), [a validator for every AI draft](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/copilot/validator.py)
-
-**Secure** · [masking personal data](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/copilot/pii.py) before it reaches the model, [prompt injection tests](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/eval/attacks_v2.yml)
-
-**Fix** · [what broke, and how I fixed it](https://github.com/gorkemhayan/diamond-expert-copilot#what-broke-and-how-i-fixed-it)
-
-I use Claude Code to build faster, and I review every change it makes.
+<table>
+  <tr><td><b>AI</b></td><td><code>Claude API</code> <code>Prompt design</code> <code>Structured JSON output</code> <code>Retrieval with sources</code> <code>MCP</code> <code>Whisper</code></td></tr>
+  <tr><td><b>Automation</b></td><td><code>n8n</code> <code>Webhooks</code> <code>REST APIs</code> <code>Telegram alerts</code> <code>Retries and deduplication</code></td></tr>
+  <tr><td><b>Testing</b></td><td><code>LLM evals</code> <code>Frozen test sets</code> <code>Output validation</code> <code>Zod</code> <code>pytest</code> <code>Vitest</code></td></tr>
+  <tr><td><b>AI security</b></td><td><code>Prompt injection testing</code> <code>Personal data masking</code> <code>Access control</code> <code>Rate limits</code></td></tr>
+  <tr><td><b>Backend</b></td><td><code>Python</code> <code>FastAPI</code> <code>Node.js</code> <code>SQLite</code></td></tr>
+  <tr><td><b>Frontend and video</b></td><td><code>TypeScript</code> <code>React</code> <code>Remotion</code> <code>SVG animation</code></td></tr>
+  <tr><td><b>Workflow</b></td><td><code>Git</code> <code>GitHub Actions</code> <code>PowerShell</code></td></tr>
+</table>
