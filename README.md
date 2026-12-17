@@ -2,7 +2,7 @@
   <img src="banner.webp" width="100%" alt="Animated night scene: a hooded figure codes at a desk while the windows of the building outside spell build, break, hunt, fix" />
 </p>
 
-3rd-year IT student in Gdynia, Poland. I build small AI tools, hunt for the ways they fail, and fix them.
+3rd-year IT student. I build small AI tools, hunt for the ways they fail, and fix them.
 
 **LLM apps** · Claude API, prompt design, structured JSON output, retrieval with cited sources, prompt caching, cost tracking
 
