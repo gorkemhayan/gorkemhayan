@@ -1,24 +1,7 @@
-<p align="center">
-  <img src="banner.gif" width="100%" alt="night shift" />
-</p>
+# Görkem Hayan
 
+3rd-year IT student in Gdynia, Poland. I build small AI tools and test where they break.
 
+**[Diamond Expert Copilot](https://github.com/gorkemhayan/diamond-expert-copilot)**: an unofficial agent-assist prototype for jewelry customer service. Claude drafts, a validator checks, a human sends. Includes evals with frozen test sets, a pilot with two people, and a list of what broke.
 
-<p align="center">
-  <code>SOC</code> · <code>DFIR</code> · <code>Threat Hunting</code> · <code>Detection</code>
-</p>
-
-<p align="center">
-  <b>it student. learning to hunt in logs.</b><br/>
-  wazuh · sysmon · volatility · splunk · wireshark
-</p>
-
-<p align="center">
-  <sub>status: night shift · <code>tail -f /var/log/*</code></sub>
-</p>
-
-<p align="center">
-  <img src="hunt-grid.svg" width="100%" alt="hunt" />
-</p>
-
-<!-- ZmxhZ3t5MHVfcjM0ZF90aDNfbDBnc30= -->
+Python · FastAPI · SQLite · Claude API · n8n · MCP
