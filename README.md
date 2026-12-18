@@ -15,3 +15,13 @@
   <tr><td><b>Frontend and video</b></td><td><code>JavaScript</code> <code>TypeScript</code> <code>React</code> <code>PWA</code> <code>Remotion</code> <code>SVG animation</code></td></tr>
   <tr><td><b>Workflow</b></td><td><code>Git</code> <code>GitHub Actions</code> <code>PowerShell</code></td></tr>
 </table>
+
+<br/>
+
+<table>
+  <tr><td colspan="2"><b>Projects</b></td></tr>
+  <tr><td><a href="https://github.com/gorkemhayan/diamond-expert-copilot">diamond-expert-copilot</a></td><td>Agent-assist for jewelry customer service: Claude drafts, a validator checks, a human sends. Evals, prompt injection tests, n8n, MCP.</td></tr>
+  <tr><td><a href="https://github.com/gorkemhayan/animation-studio">animation-studio</a></td><td>Turns a script and a voice recording into an animated video.</td></tr>
+  <tr><td><a href="https://github.com/gorkemhayan/shared-planner-app">shared-planner-app</a></td><td>Phone app for tasks, money and messages, used daily by two people.</td></tr>
+  <tr><td><a href="https://github.com/gorkemhayan/zafer-gallery">zafer-gallery</a></td><td>Sports gallery with accounts and comments, protected in the database.</td></tr>
+</table>
