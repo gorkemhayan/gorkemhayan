@@ -1,6 +1,6 @@
 **I find and fix bugs in open-source security tools.**
 
-3rd-year IT student in Gdynia, Poland. Interested in AI security and digital forensics. Looking for an internship.
+3rd-year IT student in Gdynia, Poland. Interested in AI security and digital forensics. Looking for an internship. [LinkedIn](https://www.linkedin.com/in/gorkemhayan/)
 
 ### Selected contributions
 
