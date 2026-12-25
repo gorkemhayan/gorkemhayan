@@ -1,6 +1,6 @@
 **I find and fix bugs in open-source security tools.**
 
-3rd-year IT student in Gdynia, Poland. Interested in AI security and digital forensics. Looking for an internship. [LinkedIn](https://www.linkedin.com/in/gorkemhayan/)
+3rd-year Software Development student in Gdynia, Poland. Interested in AI security and digital forensics. Looking for an internship or junior role in security or applied AI in the Gdańsk area. [LinkedIn](https://www.linkedin.com/in/gorkemhayan/)
 
 ### Selected contributions
 
@@ -17,7 +17,7 @@
 
 ### Project
 
-[**diamond-expert-copilot**](https://github.com/gorkemhayan/diamond-expert-copilot): Claude drafts a customer service reply, a validator checks it, a human sends it. With tests, prompt injection checks and an [evaluation report](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/docs/EVALUATION_REPORT.md).
+[**diamond-expert-copilot**](https://github.com/gorkemhayan/diamond-expert-copilot): Claude drafts a customer service reply, a validator checks it, a human sends it. I tested it with 12 attacks that it had not seen before: keyword rules caught 4, Claude Sonnet caught all 12. The method and its limits are in the [evaluation report](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/docs/EVALUATION_REPORT.md).
 
 ### Tools
 
