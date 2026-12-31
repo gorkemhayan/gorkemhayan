@@ -4,7 +4,7 @@
 
 ### Selected contributions
 
-70+ merged pull requests in projects I don't own, [all of them here](https://github.com/search?q=author%3Agorkemhayan+is%3Apr+is%3Amerged+-user%3Agorkemhayan&type=pullrequests&s=created&o=desc).
+80+ merged pull requests in projects I don't own, [all of them here](https://github.com/search?q=author%3Agorkemhayan+is%3Apr+is%3Amerged+-user%3Agorkemhayan&type=pullrequests&s=created&o=desc).
 
 | Project | What I fixed |
 | --- | --- |
@@ -19,7 +19,9 @@
 
 I also contribute to the [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries/pulls?q=is%3Apr+is%3Amerged+author%3Agorkemhayan), Velociraptor, Scapy, DefectDojo and Nub.
 
-### Project
+### Projects
+
+[**k8s-blindspots**](https://github.com/gorkemhayan/k8s-blindspots): a Kubernetes risk can be written in many ways, and scanners miss some of them. This tool writes ten risks in up to 26 forms and shows which ones your policy lets through. The [chart](https://gorkemhayan.github.io/k8s-blindspots/) compares seven popular scanners.
 
 [**diamond-expert-copilot**](https://github.com/gorkemhayan/diamond-expert-copilot): Claude drafts a customer service reply, a validator checks it, a human sends it. I tested it with 12 attacks that it had not seen before: keyword rules caught 4, Claude Sonnet caught all 12. The method and its limits are in the [evaluation report](https://github.com/gorkemhayan/diamond-expert-copilot/blob/main/docs/EVALUATION_REPORT.md).
 
